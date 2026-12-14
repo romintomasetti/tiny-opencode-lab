@@ -1,0 +1,11 @@
+{
+    "dockerFile": "../dockerfile",
+    "customizations": {
+        "vscode": {
+            "extensions": [
+                "eamodio.gitlens",
+                "mhutchie.git-graph"
+            ]
+        }
+    }
+}
